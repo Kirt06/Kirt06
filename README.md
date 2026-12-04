@@ -5,8 +5,10 @@
 ### Product-minded developer — I build small, complete web apps for real people with real workflows
 
 <p>
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kirt06"><img src="https://www.gitskins.com/api/section/hero?username=kirt06&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209512016%3Fu%3Ded537519cfb0f59088a9e721028c30bc16410fe2%26v%3D4" alt="kirt06 hero visual" /></a>
+  <img src="./assets/room.svg" width="720" alt="Pixel art of Kirtan's desk: a monitor showing git commits, a shelf of books for each tool, and a Sony FX3 camera on a side table" />
 </p>
+
+<sub>The shelf holds a book for each tool I work with; the FX3 is on the side table.</sub>
 
 <p>
   <a href="https://github.com/kirt06"><img src="https://img.shields.io/badge/GitHub-kirt06-181717?logo=github" alt="GitHub" /></a>
@@ -61,15 +63,25 @@ Parking coordination for a Diwali event. Work in progress.
 | **Quality** | Vitest, Playwright, ESLint, strict type checking |
 | **Delivery** | Docker, scheduled jobs, email notifications, Excel/CSV/PDF exports |
 
+### On the shelf
+
+**Web & full stack**
+
 <p>
-  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/React-Advanced-20232A?logo=react&logoColor=61DAFB" alt="React: Advanced" />
+  <img src="https://img.shields.io/badge/Next.js-Advanced-000000?logo=nextdotjs&logoColor=white" alt="Next.js: Advanced" />
+  <img src="https://img.shields.io/badge/Supabase-Expert-3FCF8E?logo=supabase&logoColor=white" alt="Supabase: Expert" />
+  <img src="https://img.shields.io/badge/TypeScript-Proficient-3178C6?logo=typescript&logoColor=white" alt="TypeScript: Proficient" />
+  <img src="https://img.shields.io/badge/Vercel-Advanced-000000?logo=vercel&logoColor=white" alt="Vercel: Advanced" />
+  <img src="https://img.shields.io/badge/Git_%26_GitHub-Proficient-F05032?logo=git&logoColor=white" alt="Git and GitHub: Proficient" />
+</p>
+
+**AI tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-Expert-D97757?logo=claude&logoColor=white" alt="Claude Code: Expert" />
+  <img src="https://img.shields.io/badge/Codex-Expert-412991" alt="Codex: Expert" />
+  <img src="https://img.shields.io/badge/Grok-Expert-000000?logo=x&logoColor=white" alt="Grok: Expert" />
 </p>
 
 ## What I'm looking for
@@ -83,14 +95,3 @@ thing.
 
 The fastest way to reach me is a message on <a href="https://github.com/kirt06">GitHub</a>.
 <!-- TODO: add LinkedIn and/or a public contact email -->
-
-<p align="center"><sub>Header image by <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kirt06">GitSkins</a></sub></p>
-
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
