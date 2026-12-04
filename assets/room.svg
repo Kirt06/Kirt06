@@ -241,4 +241,5 @@
 <rect x="622" y="204" width="14" height="7" fill="#17181c" />
 <rect x="616" y="205" width="6" height="5" fill="#3a3d44" />
 <text x="659" y="258" font-family="ui-monospace,Menlo,monospace" font-size="9" font-weight="700" fill="#1b1e25" text-anchor="middle" shape-rendering="geometricPrecision">FX3</text>
+<text x="360" y="346" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="22" font-weight="700" letter-spacing="3" fill="#f1e4c3" text-anchor="middle" shape-rendering="geometricPrecision">BSN - Building Something New</text>
 </g></svg>
